@@ -11,9 +11,9 @@ sudo apt-get install docker-ce<br>
 You can install Docker latest version on CentOS with the below commands<br>
 
 **Installing docker in CentOS**<br>
-sudo yum install -y yum-utils device-mapper-persistent-data lvm2
-sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
-sudo yum install docker-ce
+sudo yum install -y yum-utils device-mapper-persistent-data lvm2<br>
+sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo<br>
+sudo yum install docker-ce<br>
 
 **Listing docker images**<br>
 docker images
@@ -43,7 +43,7 @@ docker ps -a
 docker ps -aq
 
 **Finding the IP adress of a container**<br>
-docker inspect ubuntu1 | grep IPA
+docker inspect ubuntu1 | grep IPA<br>
 docker inspect -f {{.NetworkSettings.IPAddress}} ubuntu1<br>
 
 **Building a docker image from a Dockerfile**<br>
