@@ -1,0 +1,1 @@
+For consulting/training assignments, you can drop an email to jegan@tektutor.org
