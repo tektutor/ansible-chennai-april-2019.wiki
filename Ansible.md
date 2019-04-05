@@ -42,7 +42,7 @@ ansible -i hosts ubuntu1 -m ping<br>
 ansible -i hosts all -m shell -a "uptime"<br>
 ansible -i hosts all -m shell -a "hostname -i"<br>
 
-**Running an Ansible playbook<br>**
+**Running an Ansible playbook**<br>
 ansible-playbook -i hosts install-nginx.yml
 
 For consulting/training assignments, you can drop an email to jegan@tektutor.org
