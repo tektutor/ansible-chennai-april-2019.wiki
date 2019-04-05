@@ -44,5 +44,3 @@ ansible -i hosts all -m shell -a "hostname -i"<br>
 
 **Running an Ansible playbook**<br>
 ansible-playbook -i hosts install-nginx.yml
-
-For consulting/training assignments, you can drop an email to jegan@tektutor.org
