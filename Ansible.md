@@ -36,7 +36,7 @@ docker build -t tektutor/ansible-centos .
 Once the image is built successfully, you should be able to see your custom image with the below command 
 docker images
 
-**Running Ansible ad-hoc commands<br>
+**Running Ansible ad-hoc commands**<br>
 ansible -i hosts all -m ping<br>
 ansible -i hosts ubuntu1 -m ping<br>
 ansible -i hosts all -m shell -a "uptime"<br>
